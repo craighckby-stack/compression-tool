@@ -1,0 +1,14 @@
+# Dependencies & Build Output
+node_modules/
+dist/
+
+# Environment & Local Secrets
+.env
+.env.local
+.env.*.local
+.vault_master.key
+
+# Logs & OS Files
+*.log
+.DS_Store
+Thumbs.db
